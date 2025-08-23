@@ -3,16 +3,14 @@ import { StyleSheet } from "react-native";
 const styles = StyleSheet.create({
     resultImc: {
         flex: 1,
-        marginTop: 15,
-        paddingTop: 60,
         borderRadius: 50,
         alignItems: "center",
         width: "100%",
     },
     numberImc: {
-        fontSize: 48,
+        fontSize: 30,
         color: "#ff0043",
-        fontWeight: "bold"
+        fontWeight: "bold",
     },
     information: {
         fontSize: 18,
